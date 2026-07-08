@@ -1,0 +1,65 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Collaborative Whiteboard</title>
+
+    <link rel="stylesheet" href="style.css">
+</head>
+
+<body>
+
+    <header>
+
+        <h1>🖍 Collaborative Whiteboard</h1>
+
+        <div class="toolbar">
+
+           <label>Nama</label>
+
+            <input
+            type="text"
+            id="username"
+            placeholder="Masukkan nama">
+
+            <span id="onlineCount">
+            🟢 Online : 1 User
+            </span>
+
+            <label>Warna</label>
+
+            <input
+                type="color"
+                id="color"
+                value="#000000">
+
+            <label>Ukuran</label>
+
+            <input
+                type="range"
+                id="size"
+                min="2"
+                max="15"
+                value="3">
+
+            <button id="clearBtn">
+                Clear Canvas
+            </button>
+
+            <button id="downloadBtn">
+                Download Image
+            </button>
+
+        </div>
+
+    </header>
+
+    <canvas id="canvas"></canvas>
+<script src="https://cdn.socket.io/4.8.1/socket.io.min.js"></script>
+<script src="script.js"></script>
+
+</body>
+
+</html>

@@ -1,0 +1,86 @@
+*{
+    margin:0;
+    padding:0;
+    box-sizing:border-box;
+    font-family:'Segoe UI',Tahoma,Geneva,Verdana,sans-serif;
+}
+
+body{
+    background:#eef2f7;
+}
+
+header{
+    background:linear-gradient(90deg,#4f46e5,#7c3aed);
+    color:white;
+    padding:20px;
+    box-shadow:0 3px 10px rgba(0,0,0,.2);
+}
+
+header h1{
+    margin-bottom:15px;
+    font-size:28px;
+}
+
+.toolbar{
+    display:flex;
+    flex-wrap:wrap;
+    gap:15px;
+    align-items:center;
+}
+
+.toolbar label{
+    font-weight:bold;
+}
+
+input[type=text]{
+    width:180px;
+    padding:8px;
+    border:none;
+    border-radius:6px;
+}
+
+input[type=color]{
+    width:45px;
+    height:40px;
+    border:none;
+    cursor:pointer;
+}
+
+input[type=range]{
+    width:120px;
+}
+
+button{
+    padding:10px 18px;
+    border:none;
+    border-radius:8px;
+    cursor:pointer;
+    color:white;
+    font-weight:bold;
+    transition:.3s;
+}
+
+#clearBtn{
+    background:#ef4444;
+}
+
+#clearBtn:hover{
+    background:#dc2626;
+}
+
+#downloadBtn{
+    background:#10b981;
+}
+
+#downloadBtn:hover{
+    background:#059669;
+}
+
+canvas{
+    display:block;
+    width:100%;
+    height:calc(100vh - 130px);
+    background:white;
+    cursor:crosshair;
+    touch-action:none;
+}
